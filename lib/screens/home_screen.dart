@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:navigate_route/detail_screen.dart';
+import 'package:navigate_route/screens/detail_screen.dart';
 
 class HomeScreen extends StatelessWidget {
   static String routeName = '/';

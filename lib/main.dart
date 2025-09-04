@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:navigate_route/detail_screen.dart';
-import 'package:navigate_route/home_screen.dart';
+import 'package:navigate_route/screens/detail_screen.dart';
+import 'package:navigate_route/screens/home_screen.dart';
 
 void main() {
   runApp(const MyApp());
